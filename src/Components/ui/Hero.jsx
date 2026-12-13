@@ -29,11 +29,11 @@ function Hero() {
               xmlns="http://www.w3.org/2000/svg"
             >
               <g
-                clip-path="url(#a)"
+                clipPath="url(#a)"
                 stroke="#ffd6a8"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
+                strokeWidth="1.5"
+                strokeLinecap="round"
+                strokeLinejoin="round"
               >
                 <path d="M3.208 7.185A3.333 3.333 0 0 1 7.192 3.21a3.333 3.333 0 0 1 5.616 0 3.333 3.333 0 0 1 3.984 3.983 3.334 3.334 0 0 1 0 5.617 3.333 3.333 0 0 1-3.975 3.983 3.334 3.334 0 0 1-5.625 0 3.333 3.333 0 0 1-3.984-3.975 3.333 3.333 0 0 1 0-5.633" />
                 <path d="m7.5 9.999 1.667 1.666L12.5 8.332" />
@@ -72,9 +72,9 @@ function Hero() {
                 <path
                   d="M22 12A10 10 0 1 1 12 2m10 0L12 12m4-10h6v6"
                   stroke="#fff"
-                  stroke-width="1.5"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
+                  strokeWidth="1.5"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
                 />
               </svg>
               Explore Products
@@ -95,16 +95,16 @@ function Hero() {
                   <path
                     d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"
                     stroke="#be945a"
-                    stroke-width="1.5"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
                   />
                   <path
                     d="m9 12 2 2 4-4"
                     stroke="#be945a"
-                    stroke-width="1.5"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
                   />
                 </svg>
               </div>
@@ -130,9 +130,9 @@ function Hero() {
                   <path
                     d="M4 13.999a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02a1 1 0 0 0 .94 1.35h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02a1 1 0 0 0-.94-1.35z"
                     stroke="#be945a"
-                    stroke-width="1.5"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
                   />
                 </svg>
               </div>
@@ -156,16 +156,16 @@ function Hero() {
                   <path
                     d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2z"
                     stroke="#be945a"
-                    stroke-width="1.5"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
                   />
                   <path
                     d="M21 16v2a4 4 0 0 1-4 4h-5"
                     stroke="#be945a"
-                    stroke-width="1.5"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
                   />
                 </svg>
               </div>
